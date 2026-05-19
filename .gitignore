@@ -1,0 +1,15 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Local-only Terraform values and Snowflake keys
+*.auto.tfvars
+*.tfvars
+*.p8
+*.pem
+
+# Keep the example values tracked
+!terraform.tfvars.example
