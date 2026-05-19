@@ -1,4 +1,4 @@
-name: Terraform Demo
+name: Terraform Snowflake
 on:
   pull_request:
     branches:
